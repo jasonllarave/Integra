@@ -1,0 +1,858 @@
+/*Estilos para Servicios.js*/
+
+body {
+  overflow-x: hidden;
+   background: linear-gradient(135deg, #f5f2cb, #e4d9c4b2, #f1ba5486);
+}
+.servicioscontent{
+  
+  padding-bottom: -18rem;
+  height: auto;
+}
+
+.Servicios{
+
+    background: linear-gradient(135deg, #fff1c4, #f0bdff11, #f7d07cef);
+    padding-top: 3rem;
+    padding: 2rem;
+    text-align: center;
+    font-size: 22px;
+    
+      color: #0a4d8c;
+  margin-bottom: 10px;
+  position: relative;
+  
+
+    
+}
+
+.Servicios_h2::after{
+content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+    background: #0a4d8c;
+    margin-top: -10rem;
+     margin-left: -2rem;
+    
+}
+
+.coneimg{
+   object-fit: cover ;
+   width: 97.7vw;
+   height: 80vh;
+   position: fixed;
+   top: 0;
+   left: 0;
+   z-index: -1 ;
+}
+
+.Servicios p{
+  font-size: 20px;
+}
+
+/*_________________________________*/
+
+
+
+
+
+
+
+/*Estilos para Paginaservicios*/
+
+
+         /*primer card*/
+
+
+.serviciosProfesionales{
+    
+    display: 'flex';
+    gap: 2rem;
+ 
+    padding: 0px;
+   
+   
+
+}
+
+.serviciosProfesionales h1{
+
+    text-align: center;
+    box-shadow: -7px -2px 11px rgba(4, 46, 124, 0.425);
+   font-size: 34px;
+  margin-top: -414px;
+  padding: 1px;
+  border-radius: 15px 15px 15px ;
+  border: 1.5px solid #e08a286b;
+line-height: 180%;
+padding-bottom: -10%;
+ text-shadow: 1px 1px 2px rgba(41, 41, 36, 0.932);
+color: #813909;
+background-color: #f8e4a26b;
+margin-left: -1.1rem;
+
+}
+
+.serviciosProfesionales p {
+
+    
+    margin-top: 10px;
+}
+
+.serviciosprofesionales_parr{
+ text-align: justify;
+  line-height: 150%;
+    background: linear-gradient(135deg, #eed47f10, #f5e5b211, #f8e1950e);
+    font-size: 20px;
+    padding: 2.5rem;
+    box-shadow: -6px 8px 10px rgba(52, 55, 224, 0.568);
+    border-radius: 55px 55px 55px;
+    width: 505px;
+    height: 180px;
+    color: rgb(58, 55, 51);
+    text-shadow: -1px 1px 7px rgb(238, 197, 110);
+    border: 5px solid #e1d1f1;
+    padding-bottom: 5rem;
+    
+   
+  
+}
+
+.servP1-section-bg {
+ position: relative;
+  background-size: cover;      /* Ajusta la imagen sin deformarla */
+  background-position: center; /* Centrada */
+  background-repeat: no-repeat;
+  height: auto; 
+}
+
+
+/* capa que oculta la imagen mientras se lee la sección */
+.servP1-section-bg .overlay {
+  background: rgba(255, 255, 255, 0.95); /* casi blanco */
+  width: 6rem;
+  height: 6rem;
+  padding: 2rem;
+  transition: background 0.6s ease-in-out;
+  overflow: auto;
+}
+
+
+/* cuando sales de la sección, la imagen se revela más */
+.section-bg.inactive .overlay {
+  background: rgba(255, 255, 255, 0.6); /* más transparente */
+}
+
+
+
+.servP{
+
+    
+   
+    padding: 85px;
+    margin-top: 10px;
+    border-radius: 10px 10px 10px;
+   max-width: 48%;
+    
+}
+
+.servP1{
+     background-color: rgba(245, 243, 242, 0.384);
+    margin-top: 0px;
+    border-radius: 10px 10px 10px;
+    display: flex;
+    
+    gap: 2rem;
+    margin-right: -26px ;
+    margin-left: -27px;
+    padding: 1rem;
+box-shadow: -1px -1px 6px #ebd17aa6;
+}
+.servP1:hover{
+    background-color: rgba(245, 243, 242, 0.658);
+}
+.img1{
+ 
+ margin-left: -7px;
+ border-radius: 8px ;
+    width: 500px;
+ height: 300px;
+ object-fit: cover;
+ box-shadow: -3px -9px 6px #ebd17aa6;
+ 
+}
+
+/*espacio imagen detras de tarjetas*/
+.pcimg {
+  width: 1299px;
+  position: absolute;
+  margin-top: 0.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: -10;
+  
+  pointer-events: none;
+  height: 57rem;
+  border-radius: 10px 10px 10px;
+  box-shadow: -1px 2px 5px #eed47f;
+  
+}
+
+.secuimg{
+  width: 1299px;
+  position: absolute;
+  margin-top: 0.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: -10;
+  
+  pointer-events: none;
+  height: 57rem;
+  border-radius: 10px 10px 10px;
+  box-shadow: -1px 2px 5px #eed47f;
+}
+
+.redessimg{
+   width: 1299px;
+  position: absolute;
+  margin-top: 0.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: -10;
+  opacity: 0.99;
+  pointer-events: none;
+  height: 58.6rem;
+  border-radius: 10px 10px 10px;
+  box-shadow: -1px 2px 5px #eed47f;
+  
+ 
+}
+
+
+.servcont,
+.servcont2,
+.servcont3 {
+  margin-left: -20px;
+  margin-right: 10px;
+  background-color: #fff5d6ee;
+  max-width: 800px;
+  padding-bottom: 2px;
+  padding-right: 50px;
+  padding-left: 20px;
+   border-radius: 10px 10px 10px;
+   box-shadow: -3px -0.5px 2px #dab66883;
+  text-align: justify;
+  text-shadow: 1px 0px 0px #c7cbe7;
+  color: rgb(42, 27, 48);
+  line-height: 25px;
+ 
+}
+
+
+
+
+/*
+.servcont{
+    background-color: rgba(16, 16, 226, 0.055);
+    margin-top: -139px;
+  margin-left: -20px;
+  margin-right: -10px;
+    border-radius: 5px 5px 5px;
+    
+}*/
+
+.servcont h2{
+    font-size: 30px;
+    margin-top:10px ;
+    text-align: center;
+}
+
+.servcont p{
+    font-size: 18px;
+   
+} 
+
+
+
+/*_________________________________*/
+
+/*segundo card*/
+
+
+.servP2{
+  background-color: rgba(245, 243, 242, 0.384);
+    margin-top: 3rem;
+    border-radius: 10px 10px 10px;
+    display: flex;
+    
+    gap: 2rem;
+    margin-right: -26px ;
+    margin-left: -27px;
+    padding: 1rem;
+box-shadow: -1px -1px 6px #ebd17aa6;
+}
+
+.servP2:hover{
+    background-color: rgba(245, 243, 242, 0.658);
+}
+
+.img2{
+
+     margin-left: -7px;
+ border-radius: 8px ;
+ width: 400px;
+ height: 300px;
+ object-fit: cover;
+ box-shadow: -3px -9px 6px #ebd17aa6;
+}
+/*
+.servcont2{
+    background-color: rgba(16, 16, 226, 0.055);
+    margin-top: -110px;
+  margin-left: -20px;
+  margin-right: -10px;
+    border-radius: 5px 5px 5px;
+}
+*/
+
+
+.servcont2 h2{
+ font-size: 30px;
+    margin-top:10px ;
+    text-align: center;
+
+}
+
+.servcont2 p {
+    font-size: 18px;
+}
+
+
+/*_________________________________*/
+
+
+/*tercer card*/
+
+.servP3{
+    background-color: rgba(245, 243, 242, 0.384);
+   margin-top: 3rem;
+    border-radius: 10px 10px 10px;
+    display: flex;
+    
+    gap: 2rem;
+    margin-right: -26px ;
+    margin-left: -27px;
+    padding: 1rem;
+    box-shadow: -1px -1px 6px #ebd17aa6;
+    
+}
+.servP3:hover{
+    background-color: rgba(245, 243, 242, 0.658);
+}
+
+.img3{
+    margin-left: -7px;
+ border-radius: 8px ;
+ width: 400px;
+ height: 300px;
+ object-fit: cover;
+ box-shadow: -1px -1px 6px #ebd17aa6;
+ box-shadow: -3px -9px 6px #ebd17aa6;
+}
+/*
+.servcont3{
+    background-color: rgba(16, 16, 226, 0.055);
+    margin-top: -89px;
+  margin-left: -20px;
+  margin-right: -10px;
+    border-radius: 5px 5px 5px;
+}*/
+
+.servcont3 h2{
+ font-size: 30px;
+    margin-top:10px ;
+    text-align: center;
+
+}
+
+.servcont3 p {
+    font-size: 18px;
+}
+
+
+
+/*_________________________________*/
+
+
+
+/*Estilo Items*/
+
+
+.Listaitem1{
+ background: linear-gradient(135deg, #2435cc2d, #ebd17a11, #c851e00a);
+   margin-top: 60px;
+   margin-right: 850px;
+ 
+ border-radius: 5px 5px 5px;
+ padding: 1px;
+ padding-left: 1px;
+ padding-right: 150px;
+box-shadow: -1px -1px 8px #f3d880;
+ 
+ 
+}
+
+
+.Listaitem2{
+
+    background: linear-gradient(135deg, #2435cc1e, #ebd17a11, #c851e00a);
+    margin-top: -599px;
+   margin-right: 392px;
+    margin-left: 430px;
+     border-radius: 5px 5px 5px;
+     padding: 1px;
+      
+     padding-left: 7px;
+     
+     box-shadow: -1px -1px 8px #f3d880;
+     
+   
+
+}
+
+
+.Listaitem3{
+
+    background: linear-gradient(135deg, #2435cc0e, #ebd17a11, #c851e00a);
+    margin-top: -547px;
+    margin-right: -6px;
+    margin-left: 888px;
+    border-radius: 5px 5px 5px;
+    padding: 20px;
+    box-shadow: -2px -1px 10px rgb(255, 255, 255);
+    padding-left: 7px;
+    padding: 1px;
+    box-shadow: -1px -1px 8px #f3d880;
+
+}
+
+/*segunda lista de items*/
+
+.Listaitem4{
+
+ background: linear-gradient(135deg, #2435cc2d, #6c1a920a, #f3e51c0c);
+   margin-top: 60px;
+   margin-right: 850px;
+    margin-left: -4px;
+ border-radius: 5px 5px 5px;
+ padding: 1px;
+box-shadow: -2px -1px 10px rgb(255, 255, 255);
+ padding-left: 1px;
+ box-shadow: -1px -1px 8px #f3d880;
+
+}
+
+
+
+.Listaitem5{
+    background: linear-gradient(135deg, #2435cc17,#57e4c809, #ebd17a09);
+      margin-top: -615px;
+   margin-right: 392px;
+    margin-left: 430px;
+     border-radius: 5px 5px 5px;
+      padding: 1px;
+      box-shadow: -2px -1px 10px rgb(255, 255, 255);
+     padding-left: 7px;
+    box-shadow: -1px -1px 8px #f3d880;
+     
+}
+
+
+.Listaitem6{
+background: linear-gradient(135deg,  #2435cc1c,#57e4c809, #ebd17a09);
+    margin-top: -547px;
+   margin-right: -6px;
+    margin-left: 888px;
+     border-radius: 5px 5px 5px;
+ padding: 1px;
+box-shadow: -2px -1px 10px rgb(255, 255, 255);
+padding-left: 7px;
+box-shadow: -1px -1px 8px #f3d880;
+}
+
+
+/*tercera lista de items*/
+
+
+.Listaitem7{
+
+    background: linear-gradient(135deg, #2435cc25, #6c1a9207, #57e4c805, #f3e51c09, #6c1a9207);
+   margin-top: 60px;
+   margin-right: 850px;
+ 
+ border-radius: 5px 5px 5px;
+ padding: 1px;
+ padding-left: 1px;
+ padding-right: 150px;
+ box-shadow: -1px -1px 8px #f3d880;
+
+}
+
+
+.Listaitem8{
+
+    background: linear-gradient(135deg, #2435cc10,#6c1a9209 , #ebd17a09, #57e4c805);
+      margin-top: -617px;
+   margin-right: 392px;
+    margin-left: 430px;
+     border-radius: 5px 5px 5px;
+      padding: 1px;
+      
+     padding-left: 7px;
+     box-shadow: -1px -1px 8px #f3d880;
+}
+
+.Listaitem9{
+background: linear-gradient(135deg, #2435cc25,#6c1a920c, #57e4c81c, #f3e51c18, #6c1a9207);
+      margin-top: -545px;
+   margin-right: -6px;
+    margin-left: 888px;
+     border-radius: 5px 5px 5px;
+     padding: 1px;
+ box-shadow: -1px -1px 8px #f3d880;
+padding-left: 7px;
+
+
+}
+
+
+/* Contenedor del slider */
+.slider1 {
+  max-width: 579px; /* ancho del slider */
+  margin-left: 629px; /* lo manda a la derecha */
+  margin-right: -900px;
+  position: relative;
+  margin-top: -100px; /* espacio superior */
+   box-shadow: -3px -3px 6px rgba(37, 73, 235, 0.493);
+}
+
+/* Imagenes del slider */
+.slider1 img {
+  width: 100%;
+  height: 383px;
+  object-fit: cover;
+  
+  display: block;
+}
+
+/* Texto centrado sobre la imagen */
+.slide-item p {
+  position: absolute;
+  margin-top: 210px;
+  left: 49.9%;
+  transform: translateX(-50%);
+  width: 99%;
+  text-align: center;
+  background: rgba(112, 95, 70, 0.493);
+  padding: 18px 1px;
+  color: #eecdae;
+  text-shadow: 2px 2px 1px#ff660d;
+  font-size: 27px;
+  
+  opacity: 0.1;
+  animation: cascadeDown 0.8s ease forwards;
+  animation-delay: 0.4s;
+  box-shadow: 3px 2px 2px rgba(122, 103, 74, 0.938);
+  font-weight: 300;
+  border-radius: 1px 1px 6px 6px;
+  
+}
+
+/* Animación tipo cascada */
+@keyframes cascadeDown {
+  from {
+    top: -50px;
+    opacity: 0;
+  }
+  to {
+    top: 20px; /* distancia desde el borde superior de la imagen */
+    opacity: 1;
+  }
+}
+
+.slide-item {
+  position: relative;
+}
+/*_____________________________*/
+
+
+/*|||||||||||||||||||||||Estilos Listaservicios||||||||||||||||||||||||||||||||*/
+
+/*Tarjetas desarrollo software*/
+
+/*Estilos Iconos*/
+
+.Icono{
+    width: 75px;
+    height: 61px;
+   
+   padding-top: 80px;
+   padding-left: 20px;
+  padding: 20px;
+  position: relative;
+  left:-2px;
+  top: -8px;
+   opacity: 0.8;
+
+
+
+
+}
+
+#lista-Software{
+  
+  padding-left: 1px;
+  padding-right: 10px;
+ 
+  
+}
+
+
+
+
+.LisT {
+  list-style: none; /* viñetas normales */
+  padding-left: 3rem;
+  margin-left: 1px; 
+  
+}
+
+.ListaLi {
+  margin-bottom: 2rem;
+  text-align: left; 
+}
+
+.ItemContenido {
+  display: flex;
+  flex-direction: column;
+  margin-left: -40px;
+  background-color: rgba(255, 255, 255, 0.021);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: -20px;
+  box-shadow: -3px -1px 5px #d3b9663d;
+
+  
+  
+}
+
+.ItemContenido img,
+.ItemContenido span {
+  align-self: center;
+  margin-bottom: 0.5rem;
+ 
+}
+
+.TituloServicio {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  display: block;
+  width: 100%;
+   
+  
+}
+
+.TextoJustificado1{
+   text-align: justify;
+  margin: 0.7rem 0;
+  color: rgb(0, 0, 0);
+  text-shadow: 1px 2px 7px #1a6deb;
+ 
+}
+
+.TextoJustificado {
+  text-align: justify;  
+  margin: 0.7rem 0;
+  color: #351804;
+  text-shadow: 1px 1px 2px #ffae7f;
+  padding-left: 1.8rem;
+  padding: 0.7rem;
+  
+
+ 
+}
+
+
+
+.TituloServicio{
+  background-color: rgb(3, 10, 68);
+  color: white;
+ text-shadow: 3px 2px 3px rgb(76, 32, 233);
+  border-radius: 10px 10px 10px;
+  box-shadow: -1px 2px 10px #2054e0d0;
+  margin-top: -15px;
+  padding-bottom: 10px;
+ 
+}
+
+.TituloServicio2{
+    background-color: rgb(18, 68, 3);
+  color: white;
+ width: 300px;
+  border-radius: 10px 10px 10px;
+  box-shadow: -1px 2px 10px #d60e0ec0;
+  margin-top: -15px;
+  padding-bottom: 10px;
+}
+
+.TextoResumen{
+  color: #724306;
+  background: rgba(255, 255, 255, 0.082);
+text-shadow: 1px 1px 1px #f1aa7ab9;
+    box-shadow: -1px 1px 1px rgba(255, 255, 255, 0.897);
+    padding: 0.1rem;
+    border-radius: 10px 10px 10px;
+    text-align: center;
+}
+
+.TextoResumen:hover{
+  background: rgba(255, 255, 255, 0.171);
+}
+
+.textoarea1{
+   background: linear-gradient(135deg, #f5c660, #ffffff91,#f7f4a8da, #e7ba5ac2);
+  border-radius: 10px 10px 10px;
+  line-height: 30px;
+  padding-right: 10px;
+  padding-left: 10px;
+  box-shadow: -1px -2px 2px #ebd07a;
+  padding-bottom: 1.72rem;
+ padding-top: 40px;
+ margin-top: -20px;
+ font-size: 19px;
+ 
+}
+
+.textoarea2{
+  background: linear-gradient(135deg,  #ebd17ae3,#ebdec3,#e7bb5a);
+  border-radius: 10px 10px 10px;
+  line-height: 30px;
+  padding-right: 10px;
+  padding-left: 10px;
+  box-shadow: -1px -2px 2px #ebd07a;
+  text-shadow: 1px 1px 7px #68121c;
+ padding-top: 40px;
+ margin-top: -20px;
+ font-size: 19px;
+ padding-bottom: 1.72rem;
+ 
+}
+
+.textoarea3{
+   background: linear-gradient(135deg, #f5c660, #fffffff3,#f7f4a8fb, #e7bb5a);
+  border-radius: 10px 10px 10px;
+  line-height: 30px;
+  padding-right: 10px;
+  padding-left: 10px;
+  box-shadow: -1px -2px 2px #ebd07a;
+  text-shadow: 1px 1px 7px #68121c;
+ padding-top: 40px;
+ margin-top: -20px;
+ font-size: 19px;
+ padding-bottom: 1.72rem;
+ 
+}
+
+/* Transición del details */
+details {
+  max-height: 2.5em; /* solo el summary visible */
+ 
+  transition: max-height 2s ease-in-out;
+ 
+}
+
+details[open] {
+  max-height: 500px; /* suficiente para expandirse */
+}
+
+summary {
+  cursor: pointer;
+  
+  
+  
+  margin-bottom: 0.5rem;
+}
+
+/*_____________________________*/
+
+
+/*--------------Silder Desarrollo---------------*/
+
+.sliderdesarrollo{
+ overflow: hidden;  
+ margin-top: 8rem;  
+ width: 100%;
+}
+
+.sliderdesatrack{
+ display: flex;
+  width: fit-content;
+  animation: scroll 95s linear infinite;
+  
+  background-color: rgba(255, 255, 255, 0.082);
+  border-bottom: 1px solid #ebd07a;
+  box-shadow: #ebd07a 2px 1px 10px;
+ padding: 1px;
+ margin-top: 1px;
+ margin-left: 20rem;
+}
+
+.sliderdesatrack img {
+width: 40px;
+  margin: 0 45px;
+  object-fit: contain;
+  filter: grayscale(30%);
+  transition: transform 0.3s;
+}
+
+.sliderdesatrack img:hover{
+ filter: grayscale(0%);
+  transform: scale(1.1);
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+
+.Footerservicios{
+  margin-top: -13rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*_____________________________*/

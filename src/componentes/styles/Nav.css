@@ -1,0 +1,273 @@
+/* src/styles/Nav.css */
+
+.navbar {
+    margin-top: 0.4rem;
+  background-color: #ffffff;
+  padding: 1px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: rgba(255, 255, 255, 0.87);
+  border-bottom: 2px solid #6cd3f07a;
+  box-shadow: #6cd3f070 -1px -3px 4px;
+ position: relative;
+ padding: 1.1rem;
+  
+ 
+}
+.navbar-logo img {
+  height: 50px;
+}
+
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+
+ max-width: 100%;
+  height: auto;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 40px;
+  margin: 0 auto;
+  margin-left: 250px;
+}
+
+.navbar-links a {
+  color: #0e70cc;
+  text-shadow: 2px 2px 2px rgba(255, 255, 255, 0.342);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ font-size: 18px;
+ border: 1px solid  #ffd54b79;
+margin: 0.2rem;
+box-shadow: 5px 5px 5px  #facb33c0;
+margin-top: 0.5rem;
+border-radius: 10px;
+padding: 5px;
+background-color: rgba(178, 207, 231, 0.055);
+}
+
+.navbar-links a:hover {
+  color: #003cff;
+  border-radius: 10px;
+   border: 0.4px solid rgba(59, 41, 216, 0.377) ;
+   background-color: rgba(204, 207, 15, 0.041);
+   box-shadow: 6px 5px 9px blue;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color:  #00c6ff;
+}
+
+
+@media (max-width: 768px) {
+  .navbar-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background: #ffffffa6 ;
+    padding: 10px;
+    border-radius: 8px;
+    z-index: 1000;
+  }
+
+  .navbar-links.activo {
+    display: flex;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+  }
+
+
+
+  /*____________________Nav Sostenibilidad_______________________________*/
+
+/* Estilos base del contenedor */
+.NavSost {
+    width: 77.4rem;
+    padding: 2rem;
+    background: linear-gradient(135deg, #ffe798 0%, #fff2b7fa 50%, #ffe693 100%);
+    margin-top: -0.1rem;
+    text-align: center;
+    padding-left: 3.5rem;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 10px blue;
+}
+
+/* Añadir un efecto de brillo sutil al contenedor */
+.NavSost::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.788), rgba(5, 29, 167, 0.377),rgba(255, 255, 255, 0.705), transparent);
+    animation: shimmer 3s infinite;
+    z-index: 1;
+}
+
+@keyframes shimmer {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+/* Estilos para el contenedor de las pestañas */
+.NavSost .MuiTabs-root {
+    position: relative;
+    z-index: 2;
+}
+
+/* Estilos para cada pestaña */
+.NavSost .MuiTab-root {
+    font-weight: 600;
+    font-size: 1rem;
+     color: rgba(156, 140, 105, 0.973);
+  text-shadow: 2px 2px 2px rgba(223, 212, 176, 0.527);
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    text-transform: none;
+    min-height: 40px; /* Reducido de 60px a 40px */
+    padding: 8px 20px; /* Reducido de 12px 24px a 8px 20px */
+    overflow: hidden;
+    background: transparent;
+    border-radius: 6px 6px 0 0; /* Reducido de 8px a 6px */
+    margin: 0 2px;
+}
+
+/* Efecto de luz que se mueve al hacer hover */
+.NavSost .MuiTab-root::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent 0%, 
+        #ffe79863 25%,
+        #d3b96462 50%,
+        #d1c49bc0 75%,
+        transparent 100%
+    );
+    transition: left 0.6s ease-in-out;
+    z-index: -1;
+}
+
+/* Cuando se hace hover, la luz se mueve */
+.NavSost .MuiTab-root:hover::before {
+    left: 100%;
+}
+
+/* Efecto hover general */
+.NavSost .MuiTab-root:hover {
+    color: #003cff;
+      
+   background-color: rgba(204, 207, 15, 0.041);
+   box-shadow: 6px 5px 9px blue;
+   background: rgba(255, 102, 0, 0.1);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(255, 118, 26, 0.993);
+}
+
+/* Pestaña seleccionada/activa */
+.NavSost .MuiTab-root.Mui-selected {
+    color: #003cff;
+    background: linear-gradient(135deg, #ffe283 0%, #ffe9a3 50%, #ffe386 100%);
+    box-shadow: 
+        0 6px 18px blue,
+        inset 0 1px 0 rgba(204, 92, 18, 0.281);
+    transform: translateY(-3px);
+    position: relative;
+    padding-top: 0.3rem;
+}
+
+/* Efecto de brillo en la pestaña activa */
+.NavSost .MuiTab-root.Mui-selected::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent 30%, #d3d3d328 50%, transparent 70%);
+    animation: activeShine 2s infinite;
+    border-radius: 6px 6px 0 0; /* Actualizado para coincidir con el nuevo border-radius */
+}
+
+@keyframes activeShine {
+    0%, 100% { opacity: 0; }
+    50% { opacity: 1; }
+}
+
+/* Indicador personalizado de la pestaña activa */
+.NavSost .MuiTabs-indicator {
+    height: 3px; /* Reducido de 4px a 3px */
+    background: linear-gradient(90deg, #ebd07a, #ffeeb8, #ebd07a);
+    border-radius: 2px;
+    box-shadow: 0 2px 8px blue;
+}
+
+/* Efecto para los botones de scroll */
+.NavSost .MuiTabs-scrollButtons {
+    color: blue;
+    background: rgba(228, 80, 11, 0.096);
+    margin: 0 4px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.NavSost .MuiTabs-scrollButtons:hover {
+    background: rgba(255, 102, 0, 0.2);
+    transform: scale(1.1);
+}
+
+/* Ajuste para el contenedor flexible de pestañas */
+.NavSost .MuiTabs-flexContainer {
+    gap: 4px;
+}
+
+/* Efecto de pulsación sutil para todas las pestañas */
+.NavSost .MuiTab-root:active {
+    transform: translateY(-1px);
+    transition: transform 0.1s ease;
+}
+
+/* Media queries para responsive */
+@media (max-width: 768px) {
+    .NavSost {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    .NavSost .MuiTab-root {
+        font-size: 0.9rem;
+        min-width: auto;
+        padding: 6px 14px; /* Ajustado para responsive también */
+    }
+}
+
+/* Efecto de ondas al hacer click */
+@keyframes ripple {
+    0% {
+        transform: scale(0);
+        opacity: 0.6;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 0;
+    }
+}

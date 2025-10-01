@@ -1,0 +1,51 @@
+body {
+  overflow-x: hidden;
+  
+}
+.slider-container {
+  overflow: hidden;
+  background-color: rgba(224, 159, 38, 0.171);
+  padding: 3px 0;
+  margin-top: -2.9rem;
+  
+    width: 82.9rem;
+
+  
+  
+}
+
+.slider-track {
+  display: flex;
+  width: fit-content;
+  animation: scroll 25s linear infinite;
+  
+  background-color: #ebd17a07;
+  border-bottom: 1.07px solid #fad458;
+  box-shadow: #ebd07a 2px 1px 10px;
+ padding: 1px;
+ margin-top: 1rem;
+ 
+
+}
+
+.slider-track img {
+  width: 120px;
+  margin: 0 30px;
+  object-fit: contain;
+  filter: grayscale(30%);
+  transition: transform 0.3s;
+}
+
+.slider-track img:hover {
+  filter: grayscale(0%);
+  transform: scale(1.1);
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
